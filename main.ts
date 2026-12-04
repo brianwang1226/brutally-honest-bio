@@ -7,6 +7,8 @@ import { join } from "node:path";
 // (400 pull requests a month) and the cost ($612 in tokens); beat 2 is the
 // twist — the annual review is an invoice stamped "payment overdue".
 // 141 chars is 50.4% of the 280 cap, one sentence, no trailing newline.
+// Revised: "annual review" (not "performance review") to keep the mechanism
+// distinct from our own Funniest One-Line Performance Review entry.
 // Premise checked: LinkedIn bio / server bill / invoice / pull requests /
 // annual review all 0 hits in used-premises.md (the only "performance
 // review" hit is a different competition with a different mechanism).
